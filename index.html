@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>التجارة الإلكترونية</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial;
+            background-color: #f2f8f7;
+            color: #333;
+            line-height: 1.9;
+        }
+
+        header {
+            background: linear-gradient(135deg, #087f8c, #20b2aa);
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: #ff9f43;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            margin: 8px;
+            border-radius: 20px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e88725;
+        }
+
+        #message {
+            font-weight: bold;
+        }
+
+        main {
+            width: 90%;
+            max-width: 950px;
+            margin: 30px auto;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 15px;
+            border-right: 5px solid #20b2aa;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        h2 {
+            color: #087f8c;
+            font-size: 23px;
+        }
+
+        h3 {
+            color: #e88725;
+        }
+
+        p, li {
+            font-size: 16px;
+        }
+
+        .main-image {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 15px;
+        }
+
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            min-width: 450px;
+        }
+
+        th {
+            background-color: #087f8c;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eaf6f5;
+        }
+
+        a {
+            color: #087f8c;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #087f8c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 24px;
+            }
+
+            main {
+                width: 94%;
+            }
+
+            .card {
+                padding: 16px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>التجارة الإلكترونية</h1>
+
+        <p>بحث عن التجارة الإلكترونية وأهميتها في العصر الحديث</p>
+
+        <p>اسم الطالبة: مريم محمد حامد علي سيد احمد</p>
+
+        <p>الكود الجامعي: 1501517</p>
+
+        <button onclick="welcome()">رسالة ترحيب</button>
+
+        <button onclick="changeColor()">تغيير لون الخلفية</button>
+
+        <p id="message"></p>
+
+    </header>
+
+    <main>
+
+        <section class="card">
+
+            <h2>1- المقدمة</h2>
+
+            <p>
+                أصبحت التكنولوجيا والإنترنت جزءًا مهمًا من حياتنا اليومية،
+                وظهر بسبب هذا التطور العديد من الطرق الحديثة للبيع والشراء.
+                ومن أهم هذه الطرق التجارة الإلكترونية، التي تسمح للأفراد
+                والشركات بعرض المنتجات وبيعها وشرائها عبر الإنترنت بسهولة
+                دون الحاجة إلى الذهاب إلى المتاجر التقليدية.
+            </p>
+
+        </section>
+
+        <section class="card">
+
+            <h2>2- مفهوم التجارة الإلكترونية</h2>
+
+            <p>
+                التجارة الإلكترونية هي عملية بيع وشراء المنتجات والخدمات
+                باستخدام الإنترنت. وتشمل عرض المنتجات، واختيارها، وإتمام
+                عمليات الدفع، وتوصيل الطلبات إلى العملاء.
+                وتتم هذه العمليات من خلال المواقع الإلكترونية أو تطبيقات
+                الهواتف المحمولة.
+            </p>
+
+            <img class="main-image"
+            src="https://upload.wikimedia.org/wikipedia/commons/3/37/E-commerce.png"
+            alt="صورة توضح التجارة الإلكترونية">
+
+        </section>
+
+        <section class="card">
+
+            <h2>3- أنواع التجارة الإلكترونية</h2>
+
+            <h3>التجارة بين الشركات والعملاء (B2C)</h3>
+
+            <p>
+                وهي بيع الشركات للمنتجات والخدمات مباشرة إلى العملاء،
+                مثل شراء الملابس والأجهزة من المتاجر الإلكترونية.
+            </p>
+
+            <h3>التجارة بين الشركات (B2B)</h3>
+
+            <p>
+                وهي عمليات البيع والشراء التي تتم بين الشركات،
+                مثل بيع المواد الخام أو المنتجات بالجملة.
+            </p>
+
+            <h3>التجارة بين الأفراد (C2C)</h3>
+
+            <p>
+                وهي بيع وشراء المنتجات بين الأفراد من خلال منصات
+                ومواقع إلكترونية.
+            </p>
+
+        </section>
+
+        <section class="card">
+
+            <h2>4- أمثلة على مواقع التجارة الإلكترونية</h2>
+
+            <h3>Amazon</h3>
+
+            <p>
+                موقع يقدم مجموعة كبيرة من المنتجات مثل الملابس
+                والأجهزة الإلكترونية والكتب.
+            </p>
+
+            <h3>Jumia</h3>
+
+            <p>
+                منصة تسوق إلكتروني توفر منتجات مختلفة للعملاء
+                في عدد من الدول، ومنها مصر.
+            </p>
+
+            <h3>AliExpress</h3>
+
+            <p>
+                موقع يتيح شراء منتجات متنوعة من بائعين مختلفين
+                عبر الإنترنت.
+            </p>
+
+        </section>
+
+        <section class="card">
+
+            <h2>5- خطوات إجراء عملية الشراء الإلكتروني</h2>
+
+            <ol>
+                <li>الدخول إلى الموقع أو التطبيق.</li>
+                <li>البحث عن المنتج المطلوب.</li>
+                <li>اختيار المنتج وإضافته إلى سلة التسوق.</li>
+                <li>كتابة بيانات التوصيل.</li>
+                <li>اختيار طريقة الدفع المناسبة.</li>
+                <li>تأكيد الطلب وانتظار وصول المنتج.</li>
+            </ol>
+
+        </section>
+
+        <section class="card">
+
+            <h2>6- مميزات وعيوب التجارة الإلكترونية</h2>
+
+            <h3>المميزات</h3>
+
+            <ul>
+                <li>توفير الوقت والجهد.</li>
+                <li>إمكانية التسوق في أي وقت.</li>
+                <li>سهولة مقارنة الأسعار والمنتجات.</li>
+                <li>الوصول إلى منتجات من أماكن مختلفة.</li>
+                <li>تقليل بعض تكاليف المتاجر التقليدية.</li>
+            </ul>
+
+            <h3>العيوب</h3>
+
+            <ul>
+                <li>الحاجة إلى اتصال بالإنترنت.</li>
+                <li>احتمال التعرض لعمليات الاحتيال الإلكتروني.</li>
+                <li>عدم القدرة على تجربة المنتج قبل الشراء.</li>
+                <li>احتمال تأخر وصول الطلبات.</li>
+            </ul>
+
+        </section>
+
+        <section class="card">
+
+            <h2>7- مقارنة بين التجارة التقليدية والإلكترونية</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <tr>
+                        <th>وجه المقارنة</th>
+                        <th>التجارة التقليدية</th>
+                        <th>التجارة الإلكترونية</th>
+                    </tr>
+
+                    <tr>
+                        <td>مكان الشراء</td>
+                        <td>المتجر</td>
+                        <td>الإنترنت</td>
+                    </tr>
+
+                    <tr>
+                        <td>وقت الشراء</td>
+                        <td>حسب مواعيد المتجر</td>
+                        <td>في أي وقت</td>
+                    </tr>
+
+                    <tr>
+                        <td>طريقة الدفع</td>
+                        <td>نقدًا أو بالبطاقة</td>
+                        <td>إلكترونيًا أو عند الاستلام</td>
+                    </tr>
+
+                    <tr>
+                        <td>الوصول للعملاء</td>
+                        <td>في نطاق المكان</td>
+                        <td>من أماكن مختلفة</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>8- أهمية التجارة الإلكترونية في المستقبل</h2>
+
+            <p>
+                من المتوقع أن تستمر التجارة الإلكترونية في التطور
+                مع انتشار الهواتف الذكية والإنترنت ووسائل الدفع الرقمية.
+                كما تساعد الشركات على الوصول إلى عدد أكبر من العملاء،
+                وتوفر فرصًا جديدة للعمل والاستثمار في المجال الرقمي.
+            </p>
+
+        </section>
+
+        <section class="card">
+
+            <h2>9- الخاتمة</h2>
+
+            <p>
+                في النهاية، أصبحت التجارة الإلكترونية من أهم مظاهر
+                التطور التكنولوجي في العصر الحديث، حيث ساعدت على
+                تسهيل عمليات البيع والشراء وتوفير الوقت والجهد.
+                وعلى الرغم من وجود بعض التحديات، فإنها أصبحت وسيلة
+                مهمة يعتمد عليها الأفراد والشركات في حياتهم اليومية.
+            </p>
+
+        </section>
+
+        <section class="card">
+
+            <h2>10- المراجع</h2>
+
+            <ul>
+
+                <li>
+                    <a href="https://www.amazon.com/" target="_blank">
+                        موقع Amazon
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.jumia.com.eg/" target="_blank">
+                        موقع Jumia Egypt
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.aliexpress.com/" target="_blank">
+                        موقع AliExpress
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://commons.wikimedia.org/wiki/File:E-commerce.png" target="_blank">
+                        مصدر الصورة - Wikimedia Commons
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>إعداد الطالبة: مريم محمد حامد علي سيد احمد</p>
+
+        <p>الكود الجامعي: 1501517</p>
+
+        <p>التجارة الإلكترونية - 2026</p>
+
+    </footer>
+
+    <script>
+
+        function welcome() {
+
+            document.getElementById("message").innerHTML =
+            "أهلاً وسهلاً بك في صفحة التجارة الإلكترونية 💗";
+
+        }
+
+        function changeColor() {
+
+            if (document.body.style.backgroundColor == "rgb(255, 243, 230)") {
+
+                document.body.style.backgroundColor = "#f2f8f7";
+
+            } else {
+
+                document.body.style.backgroundColor = "#fff3e6";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
